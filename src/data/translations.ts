@@ -21,12 +21,9 @@ export interface RecruitmentCopy {
   };
   hero: {
     meta1: string;
-    meta2: string;
-    meta3: string;
     title: string;
     description: string;
     startCta: string;
-    downloadCta: string;
     mapTitle: string;
     mapSubtitle: string;
     stats: {
@@ -34,8 +31,6 @@ export interface RecruitmentCopy {
       regionsValue: string;
       rolesLabel: string;
       rolesValue: string;
-      accessLabel: string;
-      accessValue: string;
       appLabel: string;
     };
   };
@@ -72,11 +67,6 @@ export interface RecruitmentCopy {
       cv: {
         title: string;
         subtitle: string;
-      };
-      download: {
-        title: string;
-        subtitle: string;
-        button: string;
       };
     };
     questions: {
@@ -160,7 +150,6 @@ export interface RecruitmentCopy {
         errorSize: string;
       };
     };
-    downloadReminderLabel: string;
     submitButton: string;
     submittingButton: string;
     duplicateError: string;
@@ -182,7 +171,6 @@ export interface RecruitmentCopy {
   };
   footer: {
     tagline: string;
-    publicNotice: string;
   };
 }
 
@@ -197,13 +185,10 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
     },
     hero: {
       meta1: 'Official Global Recruitment',
-      meta2: '249 Countries & Territories',
-      meta3: 'No Sign-In Required',
       title: 'Join the Official ZoZo Live Global Recruitment Team',
       description:
-        'We are recruiting experienced Super Admins, Admins, and Official Coin Sellers worldwide. Complete the custom bilingual application form and upload your CV securely without signing into any Google account.',
+        'We are recruiting experienced Super Admins, Admins, and Official Coin Sellers worldwide. Complete the recruitment form below and submit your CV securely.',
       startCta: 'Start Application',
-      downloadCta: 'Download ZoZo Live',
       mapTitle: 'ZoZo Live International Network',
       mapSubtitle: 'Hiring across Asia, Middle East, Europe, Americas, and Africa',
       stats: {
@@ -211,8 +196,6 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         regionsValue: '249 Countries',
         rolesLabel: 'Open Positions',
         rolesValue: '3 Leadership Roles',
-        accessLabel: 'Public Form',
-        accessValue: 'No Sign-In Needed',
         appLabel: 'Official App',
       },
     },
@@ -255,7 +238,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
           number: 'Step 01',
           title: 'Select Your Position & Country',
           description:
-            'Choose your desired recruitment position and select your country with its national flag.',
+            'Choose your desired recruitment position and select your country.',
         },
         {
           number: 'Step 02',
@@ -272,14 +255,14 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
     },
     form: {
       headerBanner: 'ZOZO LIVE OFFICIAL GLOBAL RECRUITMENT PORTAL',
-      formTitle: 'Custom Global Recruitment Application',
+      formTitle: 'Global Recruitment Application',
       formDescription:
-        'Only Super Admin, Admin, and Coin Seller roles · No email address required · Position-specific questions appear automatically.',
+        'Only Super Admin, Admin, and Coin Seller roles · Position-specific questions appear automatically.',
       progressLabel: 'Completed',
       sections: {
         personal: {
           title: '1. Applicant Information',
-          subtitle: 'Provide your full name, select your country with its flag, and enter your WhatsApp number.',
+          subtitle: 'Provide your full name, select your country, and enter your WhatsApp number.',
         },
         professional: {
           title: '2. Position & Platform Experience',
@@ -287,12 +270,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         },
         cv: {
           title: '3. CV Upload',
-          subtitle: 'Upload your CV securely in PDF, DOC, or DOCX format (maximum 5 MB). No Google sign-in required.',
-        },
-        download: {
-          title: '4. Official ZoZo Live App',
-          subtitle: 'Download the official ZoZo Live app at https://download.zozolive.site/',
-          button: 'Download ZoZo Live',
+          subtitle: 'Upload your CV securely in PDF, DOC, or DOCX format (maximum 5 MB).',
         },
       },
       questions: {
@@ -304,7 +282,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         },
         country: {
           label: 'Country',
-          help: 'Search by country name or browse the list with national flags.',
+          help: 'Search by country name or select your country from the list.',
           placeholder: 'Search or select your country...',
           searchPlaceholder: 'Type your country name (e.g., Bangladesh, UAE, India)...',
           emptySearch: 'No matching country found.',
@@ -376,7 +354,6 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
           errorSize: 'File exceeds the 5 MB size limit.',
         },
       },
-      downloadReminderLabel: 'Official App Download:',
       submitButton: 'Submit Application',
       submittingButton: 'Submitting Application...',
       duplicateError:
@@ -393,14 +370,13 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
       countryLabel: 'Country',
       whatsappLabel: 'WhatsApp Number',
       cvFileLabel: 'Uploaded CV',
-      downloadCardTitle: 'Download Official ZoZo Live App',
+      downloadCardTitle: 'Official ZoZo Live App',
       downloadCardSubtitle: 'Visit https://download.zozolive.site/',
-      downloadCardButton: 'Download ZoZo Live',
+      downloadCardButton: 'Open ZoZo Live',
       submitAnotherButton: 'Submit Another Application',
     },
     footer: {
       tagline: 'Official Global Recruitment Portal',
-      publicNotice: 'Secure Private Storage · Zero Google Sign-In Required for Applicants',
     },
   },
   bn: {
@@ -413,13 +389,10 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
     },
     hero: {
       meta1: 'অফিসিয়াল গ্লোবাল রিক্রুটমেন্ট',
-      meta2: 'বিশ্বের সকল দেশ ও পতাকা',
-      meta3: 'কোনো সাইন-ইন প্রয়োজন নেই',
       title: 'ZoZo Live অফিসিয়াল গ্লোবাল রিক্রুটমেন্ট টিমে যোগ দিন',
       description:
-        'আমরা বিশ্বব্যাপী দক্ষ Super Admin, Admin এবং অফিসিয়াল Coin Seller নিয়োগ দিচ্ছি। কোনো গুগল অ্যাকাউন্টে লগইন ছাড়াই সরাসরি আমাদের কাস্টম আবেদন ফর্মটি পূরণ করে আপনার সিভি জমা দিন।',
+        'আমরা বিশ্বব্যাপী দক্ষ Super Admin, Admin এবং অফিসিয়াল Coin Seller নিয়োগ দিচ্ছি। নিচের আবেদন ফর্মটি পূরণ করে আপনার সিভি জমা দিন।',
       startCta: 'আবেদন শুরু করুন',
-      downloadCta: 'ZoZo Live ডাউনলোড করুন',
       mapTitle: 'ZoZo Live আন্তর্জাতিক নেটওয়ার্ক',
       mapSubtitle: 'এশিয়া, মধ্যপ্রাচ্য, ইউরোপ, আমেরিকা এবং আফ্রিকাজুড়ে নিয়োগ চলছে',
       stats: {
@@ -427,8 +400,6 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         regionsValue: 'সকল দেশ উন্মুক্ত',
         rolesLabel: 'নিয়োগের পদ',
         rolesValue: '৩টি অফিসিয়াল পদ',
-        accessLabel: 'আবেদন পদ্ধতি',
-        accessValue: 'সাইন-ইন প্রয়োজন নেই',
         appLabel: 'অফিসিয়াল অ্যাপ',
       },
     },
@@ -470,7 +441,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         {
           number: 'Step 01',
           title: 'আপনার পদ ও দেশ নির্বাচন করুন',
-          description: 'আপনার কাঙ্ক্ষিত পদ নির্বাচন করুন এবং নিজ দেশের পতাকাসহ দেশটি বেছে নিন।',
+          description: 'আপনার কাঙ্ক্ষিত পদ এবং আপনার দেশ নির্বাচন করুন।',
         },
         {
           number: 'Step 02',
@@ -489,12 +460,12 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
       headerBanner: 'ZOZO LIVE অফিসিয়াল গ্লোবাল রিক্রুটমেন্ট পোর্টাল',
       formTitle: 'অফিসিয়াল গ্লোবাল রিক্রুটমেন্ট আবেদন ফর্ম',
       formDescription:
-        'শুধুমাত্র Super Admin, Admin এবং Coin Seller পদ · কোনো ইমেইল চাওয়া হবে না · নির্বাচিত পদের ওপর ভিত্তি করে প্রশ্ন দেখাবে।',
+        'শুধুমাত্র Super Admin, Admin এবং Coin Seller পদ · নির্বাচিত পদের ওপর ভিত্তি করে প্রশ্ন দেখাবে।',
       progressLabel: 'সম্পন্ন',
       sections: {
         personal: {
           title: '১. আবেদনকারীর ব্যক্তিগত তথ্য',
-          subtitle: 'আপনার পূর্ণ নাম, জাতীয় পতাকাসহ দেশ এবং সক্রিয় WhatsApp নম্বর প্রদান করুন।',
+          subtitle: 'আপনার পূর্ণ নাম, দেশ এবং সক্রিয় WhatsApp নম্বর প্রদান করুন।',
         },
         professional: {
           title: '২. পদ ও কাজের অভিজ্ঞতা',
@@ -502,12 +473,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         },
         cv: {
           title: '৩. সিভি (CV) আপলোড',
-          subtitle: 'PDF, DOC অথবা DOCX ফরম্যাটে সর্বোচ্চ 5 MB আকারের সিভি আপলোড করুন। কোনো গুগল লগইন লাগবে না।',
-        },
-        download: {
-          title: '৪. অফিসিয়াল ZoZo Live অ্যাপ',
-          subtitle: 'https://download.zozolive.site/ থেকে অফিসিয়াল ZoZo Live অ্যাপ ডাউনলোড করুন।',
-          button: 'ZoZo Live ডাউনলোড করুন',
+          subtitle: 'PDF, DOC অথবা DOCX ফরম্যাটে সর্বোচ্চ 5 MB আকারের সিভি আপলোড করুন।',
         },
       },
       questions: {
@@ -519,7 +485,7 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
         },
         country: {
           label: 'দেশ (Country)',
-          help: 'দেশের নাম লিখে সার্চ করুন অথবা পতাকাসহ তালিকা থেকে দেশ নির্বাচন করুন।',
+          help: 'দেশের নাম লিখে সার্চ করুন অথবা তালিকা থেকে আপনার দেশ নির্বাচন করুন।',
           placeholder: 'আপনার দেশ খুঁজুন বা নির্বাচন করুন...',
           searchPlaceholder: 'দেশের নাম লিখুন (যেমন: Bangladesh, India, UAE)...',
           emptySearch: 'কোনো দেশ পাওয়া যায়নি।',
@@ -591,7 +557,6 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
           errorSize: 'ফাইলটির আকার 5 MB সীমা অতিক্রম করেছে।',
         },
       },
-      downloadReminderLabel: 'অফিসিয়াল অ্যাপ ডাউনলোড:',
       submitButton: 'আবেদন জমা দিন',
       submittingButton: 'আবেদন জমা হচ্ছে...',
       duplicateError: 'এই আবেদনটি ইতোমধ্যে জমা হয়েছে। অনুগ্রহ করে একটু অপেক্ষা করুন।',
@@ -607,14 +572,13 @@ export const RECRUITMENT_COPY: Record<Language, RecruitmentCopy> = {
       countryLabel: 'দেশ',
       whatsappLabel: 'হোয়াটসঅ্যাপ নম্বর',
       cvFileLabel: 'আপলোডকৃত সিভি',
-      downloadCardTitle: 'অফিসিয়াল ZoZo Live অ্যাপ ডাউনলোড করুন',
+      downloadCardTitle: 'অফিসিয়াল ZoZo Live অ্যাপ',
       downloadCardSubtitle: 'ভিজিট করুন: https://download.zozolive.site/',
-      downloadCardButton: 'ZoZo Live ডাউনলোড করুন',
+      downloadCardButton: 'ZoZo Live ওপেন করুন',
       submitAnotherButton: 'আরেকটি আবেদন জমা দিন',
     },
     footer: {
       tagline: 'অফিসিয়াল গ্লোবাল রিক্রুটমেন্ট পোর্টাল',
-      publicNotice: 'নিরাপদ ও গোপনীয় সংরক্ষণ · আবেদনকারীর কোনো গুগল লগইন প্রয়োজন নেই',
     },
   },
 };

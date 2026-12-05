@@ -428,6 +428,7 @@ export function ApplicationForm({
     setCvFile(null);
     setCvCustomError('none');
     setInvalidFields({});
+    setHasValidationBanner(false);
     setSubmitErrorType('none');
     setServerErrorText('');
     setSubmissionToken(createSubmissionToken());
@@ -1094,27 +1095,6 @@ export function ApplicationForm({
           </div>
         </section>
 
-        {/* Section 4: App Download */}
-        <section className="p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <h3 className="font-display text-sm font-bold text-slate-900">
-              {copy.form.sections.download.title}
-            </h3>
-            <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">
-              {copy.form.sections.download.subtitle}
-            </p>
-          </div>
-          <a
-            href="https://download.zozolive.site/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] rounded-xl transition-colors whitespace-nowrap shrink-0"
-          >
-            <span>{copy.form.sections.download.button}</span>
-            <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-          </a>
-        </section>
-
         {hasValidationBanner && (
           <div
             role="alert"
@@ -1127,19 +1107,7 @@ export function ApplicationForm({
         )}
 
         {/* Submit Application */}
-        <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="text-xs text-slate-600">
-            <span className="font-semibold text-slate-900">{copy.form.downloadReminderLabel} </span>
-            <a
-              href="https://download.zozolive.site/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#4F46E5] underline hover:text-[#0891B2]"
-            >
-              https://download.zozolive.site/
-            </a>
-          </div>
-
+        <div className="pt-4 border-t border-slate-200 flex items-center justify-end">
           <button
             type="submit"
             disabled={submitting}

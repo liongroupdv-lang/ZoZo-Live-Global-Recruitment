@@ -128,10 +128,6 @@ export default function App() {
                   <ZoZoLogo logoUrl={brandAssets.logoUrl} size="lg" />
                   <div className="text-xs font-medium text-cyan-200 flex flex-wrap items-center gap-2">
                     <span>{copy.hero.meta1}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{copy.hero.meta2}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{copy.hero.meta3}</span>
                   </div>
                 </div>
 
@@ -152,16 +148,6 @@ export default function App() {
                     <span>{copy.hero.startCta}</span>
                     <ArrowDown className="w-4 h-4" aria-hidden="true" />
                   </button>
-
-                  <a
-                    href="https://download.zozolive.site/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-white/10 border border-white/20 hover:bg-white/15 rounded-xl transition-colors whitespace-nowrap shrink-0"
-                  >
-                    <span>{copy.hero.downloadCta}</span>
-                    <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                  </a>
                 </div>
               </div>
 
@@ -205,8 +191,8 @@ export default function App() {
               </div>
             </div>
 
-            {/* 4-Column Overview Bar */}
-            <div className="mt-10 grid grid-cols-2 lg:grid-cols-4 border border-white/15 bg-white/10 backdrop-blur-sm rounded-xl divide-y lg:divide-y-0 lg:divide-x divide-white/15">
+            {/* 3-Column Overview Bar */}
+            <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 border border-white/15 bg-white/10 backdrop-blur-sm rounded-xl divide-y sm:divide-y-0 sm:divide-x divide-white/15">
               <div className="p-5">
                 <div className="text-xs text-slate-300">{copy.hero.stats.regionsLabel}</div>
                 <div className="mt-1 font-display text-xl font-bold text-white tabular-nums">
@@ -217,12 +203,6 @@ export default function App() {
                 <div className="text-xs text-slate-300">{copy.hero.stats.rolesLabel}</div>
                 <div className="mt-1 font-display text-xl font-bold text-white tabular-nums">
                   {copy.hero.stats.rolesValue}
-                </div>
-              </div>
-              <div className="p-5">
-                <div className="text-xs text-slate-300">{copy.hero.stats.accessLabel}</div>
-                <div className="mt-1 font-display text-xl font-bold text-white">
-                  {copy.hero.stats.accessValue}
                 </div>
               </div>
               <div className="p-5">
@@ -362,11 +342,6 @@ export default function App() {
             <span className="font-display font-semibold text-slate-900">ZoZo Live</span>
             <span aria-hidden="true">·</span>
             <span>{copy.footer.tagline}</span>
-            <span aria-hidden="true">·</span>
-            <span className="inline-flex items-center gap-1">
-              <ShieldCheck className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />
-              <span>{copy.footer.publicNotice}</span>
-            </span>
           </div>
 
           <div className="flex flex-wrap items-center gap-5">
